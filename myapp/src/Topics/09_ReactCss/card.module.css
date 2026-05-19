@@ -1,0 +1,12 @@
+.card{
+    height: 300px;
+    width:250px;
+    background-color: lightblue;
+    margin: 2px;
+}
+
+.card>h2{
+    text-align: center;
+    color: blue;
+    padding: 50px;
+}

@@ -1,0 +1,15 @@
+# 3 types
+1) Inline Css
+2) global: for all componant 1 css file
+3) Module Css:- 1 css file for 1 componant
+4) Diffing algo
+5) Patching
+6) Reconciliation
+
+&) How Redux works?
+   Button Clicked on the UI (onClick ) it goes to the handlerFunction from there if fires one event to the reudx Store 
+   and then redux store action is dispatched with the current value to the reducerFunction and then reducerFunction make the changes whatever is necessary then it send the data again to the redux store and from there the changes like increment in the item goes to the UI.
+
+8)There is diffrence between the dependencies of the useCallback and the useEffect
+//useCallback:- If there is any changes in the dependencies then optimize and make it in use of that dependecnies,it will only keep it in chache it will not run 
+//useEffect:- If there is any changes in the dependencies then run again but this will run
